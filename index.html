@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Kenya County Dropdown</title>
+    <meta name="description" content="A beautifully designed custom dropdown for selecting Kenyan counties.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1 class="title">Select Your County</h1>
+        <div class="dropdown" id="countyDropdown">
+            <button class="dropdown-toggle" id="dropdownToggle" aria-haspopup="listbox" aria-expanded="false"
+                aria-labelledby="dropdownLabel">
+                <span id="dropdownLabel" class="placeholder">Choose a county...</span>
+                <i class="fa-solid fa-chevron-down arrow"></i>
+            </button>
+            <ul class="dropdown-menu" id="dropdownMenu" role="listbox" tabindex="-1">
+            </ul>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
